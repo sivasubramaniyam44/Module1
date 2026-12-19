@@ -14,10 +14,15 @@ To write a Python program that reads two integers, creates a complex number usin
 ## 💻 Program
 
 a=eval(input("Enter the no:"))
+
 b=eval(input("Enter the no:"))
+
 x=complex(a,b)
+
 print(x)
+
 print(x.real)
+
 print(x.imag)
 
 ## Output
