@@ -30,3 +30,4 @@ print(x.imag)
 <img width="1261" height="303" alt="image" src="https://github.com/user-attachments/assets/61ea5069-7eba-432d-b3cd-8a73fe2db1a1" />
 
 ## Result
+Thus the Python program that to reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts is executed successfully.
